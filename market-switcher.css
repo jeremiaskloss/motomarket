@@ -1,0 +1,6 @@
+.market-switcher{display:flex;align-items:center;min-width:0}
+.market-switcher select{max-width:225px;min-height:38px;padding:0 28px 0 9px;border:1px solid #444;border-radius:4px;background:#151515;color:#f1f1ed;font:12px system-ui,sans-serif;cursor:pointer}
+.market-switcher select:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:800px){.market-switcher select{max-width:150px;font-size:11px}.top-actions{gap:8px}}
+@media(max-width:560px){.market-switcher select{max-width:76px;min-height:36px;padding-left:5px;padding-right:17px;font-size:10px}.topbar{gap:5px}.topbar .top-actions{gap:4px}.topbar .brand-lockup{gap:5px}.topbar .header-studio-logo{width:38px}.topbar .wordmark{font-size:13px;letter-spacing:-.7px}.topbar .language button{padding:4px}}
+@media(max-width:380px){.topbar{padding-inline:7px}.market-switcher select{max-width:65px}.topbar .header-studio-logo{width:34px}.topbar .wordmark{font-size:12px}.topbar .brand-lockup{gap:4px}}
